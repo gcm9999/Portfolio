@@ -13,7 +13,7 @@ This refactored portfolio is 100% compatible with Vercel static hosting.
 cd "c:\Users\Jesus\Desktop\ProjectMaster\Gabi Portfolio"
 git init
 git add .
-git commit -m "Portfolio refactored for Vercel"
+git commit -m "Portfolio for Vercel"
 git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
 git push -u origin main
 ```

@@ -15,7 +15,7 @@ const currentLangText = document.getElementById('current-lang-text');
 const translations = {
     ca: {
         role: "Estudiant d'Enginyeria Informàtica",
-        bio: "[DESCRIPCIÓ PERSONAL - Escriu aquí la teva presentació: interessos, especialització, objectius professionals, etc.]",
+        bio: "Sóc en Gabriel, estudiant d'Enginyeria Informàtica i apassionat per construir solucions tecnològiques robustes, clares i útils. Últimament m'he especialitzat en arquitectura backend, especialment amb Python, FastAPI i PostgreSQL, i gaudeixo dissenyant sistemes que combinen eficiència, mantenibilitat i una lògica de domini ben definida. Tot i això, també he estat treballant amb frontend, utilitzant Next.js, TailwindCSS, React i altres tecnologies. Tinc una mentalitat analítica i estructurada, i acostumo a abordar els problemes des de la seva arrel. M'agrada entendre com encaixen totes les capes d'un sistema —hardware, software i fluxos de comunicació— per oferir solucions coherents i ben fonamentades.",
         contact: "Contacte",
         education_title: "Formació",
         degree: "Grau en Enginyeria Informàtica",
@@ -28,7 +28,7 @@ const translations = {
     },
     es: {
         role: "Estudiante de Ingeniería Informática",
-        bio: "[DESCRIPCIÓN PERSONAL - Escribe aquí tu presentación: intereses, especialización, objetivos profesionales, etc.]",
+        bio: "Soy Gabriel, estudiante de Ingeniería Informática y apasionado por construir soluciones tecnológicas que sean robustas, claras y útiles. Últimamente me he especializado en arquitectura backend, especialmente con Python, FastAPI y PostgreSQL, y disfruto diseñando sistemas que combinan eficiencia, mantenibilidad y una lógica de dominio bien definida. Aun así, también he trabajado con frontend, utilizando Next.js, TailwindCSS, React y otras tecnologías. Tengo una mentalidad analítica y estructurada, y suelo abordar los problemas desde su raíz. Me gusta entender cómo encajan todas las capas de un sistema —hardware, software y flujos de comunicación— para ofrecer soluciones coherentes y bien fundamentadas.",
         contact: "Contacto",
         education_title: "Formación",
         degree: "Grado en Ingeniería Informática",
@@ -41,7 +41,7 @@ const translations = {
     },
     en: {
         role: "Computer Engineering Student",
-        bio: "[PERSONAL DESCRIPTION - Write your introduction here: interests, specialization, professional goals, etc.]",
+        bio: "I'm Gabriel, a Computer Engineering student passionate about building technological solutions that are robust, clear, and genuinely useful. Lately, I've been specializing in backend architecture, particularly with Python, FastAPI, and PostgreSQL, and I enjoy designing systems that balance efficiency, maintainability, and well-defined domain logic. Even so, I've also been working on the frontend, using Next.js, TailwindCSS, React, and other technologies. I have an analytical and structured mindset, and I tend to approach problems by addressing their root cause. I enjoy understanding how all layers of a system fit together —hardware, software, and communication flows— to deliver coherent and well-grounded solutions.",
         contact: "Contact",
         education_title: "Education",
         degree: "B.S. Computer Engineering",
