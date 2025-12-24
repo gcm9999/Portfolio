@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import './background.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/80;
+  }
+
+  .hover-float {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  .hover-float:hover {
+    @apply -translate-y-2 shadow-float border-primary/20;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 antialiased;
+  }
+}
+
+@layer utilities {
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}

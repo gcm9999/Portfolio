@@ -1,0 +1,56 @@
+/* Background container - ABSOLUTE positioning, stays behind everything */
+#blob-background,
+.blob-container {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+    isolation: isolate;
+}
+
+/* Subtle static gradient layer */
+.blob-container::before {
+    content: "";
+    position: absolute;
+    inset: -20%;
+    background:
+        radial-gradient(40% 40% at 15% 20%, rgba(255, 159, 10, .12), transparent 60%),
+        radial-gradient(35% 35% at 85% 30%, rgba(255, 140, 0, .10), transparent 62%),
+        radial-gradient(45% 45% at 55% 85%, rgba(255, 240, 220, .08), transparent 65%);
+    filter: blur(30px);
+    opacity: .85;
+}
+
+/* Individual blobs - positioned via transform only */
+.blob {
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 9999px;
+
+    /* Reduced blur for better visibility */
+    filter: blur(18px);
+    opacity: 0.85;
+    mix-blend-mode: normal;
+    will-change: transform;
+
+    background:
+        radial-gradient(circle at 30% 30%, rgba(255, 255, 255, .55), transparent 45%),
+        radial-gradient(circle at 60% 70%, var(--blob-color), transparent 65%),
+        var(--blob-color);
+}
+
+/* Ensure body takes full height */
+body {
+    position: relative;
+    min-height: 100vh;
+}
+
+/* Elevate main content above background WITHOUT breaking fixed positioning */
+main {
+    position: relative;
+    z-index: 1;
+}
